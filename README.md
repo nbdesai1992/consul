@@ -8,7 +8,7 @@
 
 Describe an app in plain words. Consul turns it into a plan you approve, then builds it, tests it, and puts it online with Claude Code, on your own GitHub and Render accounts. Claude Code is the only thing you install. Everything else is set up for you, and nothing runs anywhere you don't own.
 
-[Landing page](https://nbdesai1992.github.io/consul/) · [Getting started, click by click](GETTING-STARTED.md) · [Developer setup](SETUP.md)
+[Landing page](https://nbdesai1992.github.io/consul/) · [Write-up](https://nealdes.ai/articles/consul) · [Getting started, click by click](GETTING-STARTED.md) · [Developer setup](SETUP.md)
 
 ## Three steps
 
